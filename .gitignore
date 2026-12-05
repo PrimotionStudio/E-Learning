@@ -1,0 +1,6 @@
+# Local development database and logs
+.local/
+
+# OS/editor noise
+.DS_Store
+*.log
